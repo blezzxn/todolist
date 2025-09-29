@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Register</title>
+</head>
+<body>
+<h2>Register</h2>
+<form th:action="@{/register}" method="post">
+    <label>Username:</label>
+    <input type="text" name="username" required/><br/>
+    <label>Password:</label>
+    <input type="password" name="password" required/><br/>
+    <button type="submit">Register</button>
+</form>
+<div th:if="${error}" th:text="${error}" style="color:red;"></div>
+<p>Already have an account? <a th:href="@{/login}">Login</a></p>
+</body>
+</html>

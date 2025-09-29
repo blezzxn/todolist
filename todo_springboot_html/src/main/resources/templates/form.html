@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Add Task</title></head>
+<body>
+<h1>Add Task</h1>
+<form action="#" th:action="@{/tasks}" th:object="${task}" method="post">
+    Title: <input type="text" th:field="*{title}"/><br/>
+    Description: <input type="text" th:field="*{description}"/><br/>
+    Due Date: <input type="date" th:field="*{dueDate}"/><br/>
+    Completed: <input type="checkbox" th:field="*{completed}"/><br/>
+    <input type="submit" value="Save"/>
+</form>
+<a href="/tasks">Back to List</a>
+</body>
+</html>
